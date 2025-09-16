@@ -1,0 +1,20 @@
+body {
+    background-color: rgb(123, 120, 120);
+    color:rgb(239, 255, 247);
+    font-family: Arial;
+}
+
+h1 {
+    font-family: impact;
+    background-color: dodgerblue;
+}
+
+h2 {
+    font-family: impact;
+    background-color: blue;
+}
+
+h1 {
+    font-family: impact;
+    background-color: rgb(255, 111, 0);
+}
